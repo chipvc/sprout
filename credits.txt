@@ -1,0 +1,10 @@
+Sprout — credits and licences
+
+Lesson videos and posters are drawn with open-licensed fonts:
+- Noto Sans and Noto Color Emoji, (c) Google LLC, SIL Open Font License 1.1 (https://openfontlicense.org)
+- DejaVu Sans (symbols), Bitstream Vera / DejaVu licence (free)
+Inside the app, emoji and text are drawn by your device's own fonts.
+English narration: Kokoro-82M text-to-speech (Apache License 2.0, https://huggingface.co/hexgrad/Kokoro-82M),
+  voices "Heart" (default) and "Michael", generated with kokoro-onnx (MIT).
+Vietnamese narration: recorded with a text-to-speech voice for this personal, non-commercial project.
+Pictures, lessons and code were made for this project.

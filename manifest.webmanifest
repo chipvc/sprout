@@ -1,0 +1,28 @@
+{
+ "name": "Sprout",
+ "short_name": "Sprout",
+ "description": "Sprout: playful, Montessori-inspired learning with step-by-step practice for ages 2 to 6, in English and Vietnamese.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f8f7ef",
+ "theme_color": "#2f8a4e",
+ "icons": [
+  {
+   "src": "assets/explorers-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/explorers-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/explorers-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
