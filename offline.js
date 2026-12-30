@@ -1,5 +1,5 @@
 (function(){
-  const VERSION='little-learning-explorers-static-v27';
+  const VERSION='little-learning-explorers-static-v28';
   const texts={
     checking:['Checking offline availability…','Đang kiểm tra ngoại tuyến…'],
     loading:['Downloading the game, videos and Vietnamese audio… Keep this app open.','Đang tải trò chơi, video và giọng tiếng Việt… Hãy giữ ứng dụng mở.'],

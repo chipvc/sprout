@@ -114,8 +114,10 @@ function challengeSources(id,m){const set=settingsOf(id).challenge,list=BAND_MS[
  if(set==='stretch'){const nb=BANDS[bandIdx(id)+1];const nxt=nb&&BAND_MS[nb.id][m.area];out.push(nxt?(nxt[Math.min(m.k,nxt.length-1)].src[0]):m.src[m.src.length-1])}
  return out}
 function pickReview(id,m){const P=programState(id);
- if(P.missed.length&&Math.random()<.6){const i=Math.floor(Math.random()*P.missed.length);return {miss:i}}
- const done=Object.values(MS).filter(x=>P.ms[x.id]?.mastered&&x.id!==m.id&&enabledAreas(id).includes(x.area)&&BANDS.findIndex(b=>b.id===x.band)<=bandIdx(id));
+ // v28: the warm-up stays in the round's own area (a Numbers round never opens with a Logic question)
+ const own=P.missed.map((q,i)=>MS[q.ms]?.area===m.area?i:-1).filter(i=>i>=0);
+ if(own.length&&Math.random()<.6){return {miss:own[Math.floor(Math.random()*own.length)]}}
+ const done=Object.values(MS).filter(x=>P.ms[x.id]?.mastered&&x.id!==m.id&&x.area===m.area&&BANDS.findIndex(b=>b.id===x.band)<=bandIdx(id));
  if(!done.length)return null;const r=done[Math.floor(Math.random()*done.length)];return {src:r.src[Math.floor(Math.random()*r.src.length)]}}
 function msQuestion(s){
  const m=MS[s.ms],st=stageOf(s);let q;
