@@ -1,11 +1,11 @@
 (function(){
-  const VERSION='little-learning-explorers-static-v24';
+  const VERSION='little-learning-explorers-static-v25';
   const texts={
     checking:['Checking offline availability…','Đang kiểm tra ngoại tuyến…'],
     loading:['Downloading the game, videos and Vietnamese audio… Keep this app open.','Đang tải trò chơi, video và giọng tiếng Việt… Hãy giữ ứng dụng mở.'],
     ready:['✓ Offline ready · Game + videos + Vietnamese audio downloaded','✓ Sẵn sàng ngoại tuyến · Đã tải trò chơi, video và giọng tiếng Việt'],
     missing:['Offline files not ready. Connect to Wi-Fi and retry.','Chưa sẵn sàng ngoại tuyến. Kết nối Wi-Fi rồi thử lại.'],
-    unsupported:['Offline storage is unavailable here. Open the game in Safari or its Home Screen app.','Không lưu được ngoại tuyến tại đây. Mở trò chơi trong Safari hoặc ứng dụng màn hình chính.']
+    unsupported:['Offline storage is unavailable here. Open the game in your browser or its Home Screen app.','Không lưu được ngoại tuyến tại đây. Mở trò chơi trong trình duyệt hoặc ứng dụng màn hình chính.']
   };
   let status='checking',busy=false;
   const refresh=()=>{document.querySelectorAll('[data-offline-status]').forEach(el=>{

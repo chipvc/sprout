@@ -1,5 +1,5 @@
 'use strict';
-// Hands-on materials (v17): Montessori-style manipulatives the child moves on screen.
+// Hands-on materials (v17): hands-on manipulatives the child moves on screen.
 //   tenfill – put N counters in ten frames      rods  – build N with tens rods and unit beads
 //   clock   – set the hands to a time           build – moveable alphabet: spell the pictured word
 // The same widgets run as scored questions (type 'manip') and as free play in the Playroom.

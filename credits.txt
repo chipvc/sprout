@@ -1,4 +1,5 @@
 Sprout — credits and licences
+Copyright (c) 2026 chipvc. All rights reserved. Personal use only — see LICENSE.
 
 Lesson videos and posters are drawn with open-licensed fonts:
 - Noto Sans and Noto Color Emoji, (c) Google LLC, SIL Open Font License 1.1 (https://openfontlicense.org)

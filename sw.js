@@ -1,29 +1,29 @@
 /* Offline shell, teacher voices and lesson videos, scoped to this private game. */
-const VERSION = 'little-learning-explorers-static-v24';
+const VERSION = 'little-learning-explorers-static-v25';
 const BASE = new URL('./', self.location.href);
 const url = path => new URL(path, BASE).href;
 const FILES = [
 "./",
-"style.css?v=24",
+"style.css?v=25",
 "manifest.webmanifest",
-"offline.js?v=24",
-"video-lessons.js?v=24",
-"curriculum.js?v=24",
-"learning.js?v=24",
-"curriculum-videos.js?v=24",
-"content.js?v=24",
-"vi-tts-pack.js?v=24",
-"en-tts-pack.js?v=24",
-"voice.js?v=24",
-"flow.js?v=24",
-"explain.js?v=24",
-"profiles.js?v=24",
-"program.js?v=24",
-"manip.js?v=24",
-"code.js?v=24",
-"more.js?v=24",
-"ui.js?v=24",
-"app.js?v=24",
+"offline.js?v=25",
+"video-lessons.js?v=25",
+"curriculum.js?v=25",
+"learning.js?v=25",
+"curriculum-videos.js?v=25",
+"content.js?v=25",
+"vi-tts-pack.js?v=25",
+"en-tts-pack.js?v=25",
+"voice.js?v=25",
+"flow.js?v=25",
+"explain.js?v=25",
+"profiles.js?v=25",
+"program.js?v=25",
+"manip.js?v=25",
+"code.js?v=25",
+"more.js?v=25",
+"ui.js?v=25",
+"app.js?v=25",
 "guide/guide-en.jpg",
 "guide/guide-en.mp4",
 "guide/guide-vi.jpg",
@@ -7641,7 +7641,7 @@ async function verifiedResponse(path) {
   const type = response.headers.get('content-type') || '';
   if (path === './') {
     const html = await response.clone().text();
-    if (!html.includes('<title>Sprout</title>') || !html.includes('voice.js?v=24')) throw Error('Game shell unavailable');
+    if (!html.includes('<title>Sprout</title>') || !html.includes('voice.js?v=25')) throw Error('Game shell unavailable');
   } else if (/\.mp3$/.test(path)) {
     const bytes = new Uint8Array(await response.clone().arrayBuffer());
     if (bytes.length < 1000 || !((bytes[0]===73&&bytes[1]===68&&bytes[2]===51)||(bytes[0]===255&&(bytes[1]&224)===224))) throw Error('Invalid audio '+path);

@@ -1,5 +1,5 @@
 'use strict';
-// Learning flow (v15). Each skill moves through stages, like a Montessori presentation
+// Learning flow (v15). Each skill moves through stages, like a hands-on presentation
 // followed by step-by-step independent practice:
 //   👀 Watch (lesson video, first time) → 🔁 Warm-up (a mastered skill) → 🧑‍🏫 Teacher shows
 //   → 🤝 Together (hint on screen) → ⭐ My turn (counts for mastery) → 🏆 Challenge → 🧸 Hands-on
@@ -92,7 +92,7 @@ function nextStepHTML(s,area){
  return (s.plan?stageStrip('hands',s.plan)+handsOnHTML(area):'')+'<div class="complete-buttons">'+main+'<button class="plain" data-go="child">☀️ '+T('Today’s adventure','Hành trình hôm nay')+' · '+done+'/3</button><button class="plain" data-go="rewards">⭐ '+T('My stickers','Nhãn dán')+'</button></div>';
 }
 
-// ---------- Montessori naming step for new English words ----------
+// ---------- Naming step for new English words ----------
 function wordEntry(w){return allVocab().find(x=>x[1]===w)}
 function prepareIntro(s){
  if(!s||s.diagnostic||s.area!=='english'||!s.q?.english||!wordEntry(s.q.english))return;
