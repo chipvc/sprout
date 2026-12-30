@@ -337,3 +337,18 @@ html:not([data-theme=neutral]) #app .shell > button{min-height:60px}
 .sym{display:inline-flex;align-items:center;gap:0}.sym-line{width:3px;align-self:stretch;background:repeating-linear-gradient(#8a9bb0 0 6px,transparent 6px 10px);margin:0 4px}.pix-grid.q i{background:#f6f7f9;border-style:dashed}
 
 .teacher-voice-pick{margin-top:14px}.teacher-voice-pick b{display:block;margin-bottom:6px}.teacher-voice-pick button{min-height:48px;min-width:120px}
+/* v26 device fit (audit 2026-12-30: 360–1440 px, phones + tablets, portrait + landscape) */
+select{-webkit-appearance:none;appearance:none;min-height:48px;padding:10px 38px 10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23555' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center/14px 9px;max-width:100%}
+.topright .plain{min-width:48px;justify-content:center}
+.swatch-btn{width:56px;height:56px}
+.area-bar small{font-size:max(13px,.85rem)}
+@media(max-width:480px){
+ .options{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+ .options>.answer{min-width:0}
+ .mp-frame{gap:4px;padding:6px}
+ .mp-cell{width:min(62px,calc((100vw - 132px)/5))}
+}
+label.toggle{min-height:44px;align-items:center}
+label.toggle input[type=checkbox]{width:20px;height:20px;flex:none}
+select,.fields select,.prof-fields select,.parent-area-row select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23555' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px 8px;padding-right:34px;min-height:48px}
+.prof-fields{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
